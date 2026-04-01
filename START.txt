@@ -1,0 +1,19 @@
+Pranathi Portfolio — run locally (no black screen)
+==================================================
+
+1. Unzip this folder anywhere on your PC.
+
+2. Open PowerShell in THIS folder (the one that contains package.json).
+
+3. Run:
+   npm install
+
+4. Run:
+   npm run dev
+
+5. In the terminal, copy the line that says Local: http://localhost:XXXX/
+   Open that exact URL in Chrome or Edge.
+
+6. If the page is old or wrong: press Ctrl+Shift+R to hard refresh.
+
+Note: The Hero section bug (blank page) is fixed — use the files in this zip only.
